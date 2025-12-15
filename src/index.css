@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: #e2e8f0;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: 'Outfit', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+  }
+}
+
+/* Recreated Theme from Screenshot - Calm Wellness (Default) */
+html:root {
+  --background: 150 20 96%; /* Light mint green background */
+  --foreground: 210 24 23%; /* Deep slate text */
+  --card: 0 0% 100%; /* White card */
+  --card-foreground: 210 24 23%;
+  --primary: 146 26 39%; /* Vibrant green for buttons */
+  --primary-foreground: 0 0% 100%; /* White on green */
+  --secondary: 210 20 91%; /* Light slate for secondary elements */
+  --border: 210 20 91%; /* Light border */
+  --input: 210 20 91%; /* Input background */
+  --ring: 146 26 39%; /* Green ring */
+  --radius: 0.5rem; /* Standard rounded */
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow for cards/buttons */
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1); /* Medium shadow */
+}
+
+/* Dark Theme (Optional, matching screenshot light focus) */
+html.dark {
+  --background: 222 47 11%;
+  --foreground: 210 20 98%;
+  --card: 215 25 17%;
+  --card-foreground: 210 20 98%;
+  --primary: 146 26 39%; /* Keep green for consistency */
+  --secondary: 217 25 27%;
+  --border: 217 25 27%;
+  --input: 217 25 27%;
+  --ring: 146 26 39%;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Simple Animations (subtle for clean look) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Component Styles Matching Screenshot */
+@layer components {
+  .screenshot-btn {
+    background-color: #10b981;
+    color: #ffffff;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .screenshot-btn:hover {
+    background-color: #059669;
+  }
+
+  .screenshot-outline-btn {
+    border: 1px solid #10b981;
+    color: #10b981;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .screenshot-outline-btn:hover {
+    background-color: #ecfdf5;
+  }
+
+  .screenshot-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+  }
+
+  .screenshot-input {
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.375rem;
+    padding: 0.75rem 1rem;
+    color: #1e293b;
+  }
+
+  .screenshot-input::placeholder {
+    color: #64748b;
+  }
+
+  .screenshot-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #10b981;
+    border-color: #10b981;
+  }
+
+  .screenshot-tabs {
+    display: flex;
+    gap: 0.25rem;
+    border-radius: 0.5rem;
+    background-color: #f1f5f9;
+    padding: 0.25rem;
+  }
+
+  .screenshot-tab {
+    flex: 1;
+    white-space: nowrap;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid transparent;
+  }
+
+  .screenshot-tab[data-state="active"] {
+    background-color: #ffffff;
+    color: #1e293b;
+    border-color: #e2e8f0;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: #f8fafc;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: #94a3b8;
+  }
+
+  /* Focus */
+  *:focus-visible {
+    outline: 2px solid #10b981;
+    outline-offset: 2px;
+  }
+}
+
+/* Page Enhancements Matching Screenshot */
+.hero-section {
+  position: relative;
+  background-color: #ecfdf5;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.form-section {
+  max-width: 32rem;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+}
+
+.cta-section {
+  background-color: #ecfdf5;
+  padding: 2rem;
+  text-align: center;
+}
